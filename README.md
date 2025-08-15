@@ -16,6 +16,7 @@ fake-news-detection/
 └── README.md
 
 ⚙️ Setup
+
 git clone https://github.com/your-username/fake-news-detection.git
 cd fake-news-detection
 pip install -r requirements.txt
